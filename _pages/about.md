@@ -31,6 +31,7 @@ My current research interest locates at self-improvement and synthetic data meth
 <span class='anchor' id='internships'></span>
 
 # 💻 Internships
+- *2026.10 - Now*, Research Intern, MSRA, Microsoft, Hong Kong.
 - *2026.05 - 2026.09*, Research Intern, LongCat, Meituan, Shanghai.
 - *2025.11 - 2026.04*, Research Intern, 2012 Lab, Huawei, Hong Kong.
 - *2023.05 - 2023.08*, Research Intern, Tencent News, Tencent, Beijing.
@@ -52,6 +53,10 @@ models self-improve](https://github.com/rubickkcibur/IWSI). **Chunyang Jiang**, 
 - Benchmarking Fine-Grained Error Detection in Multimodal Reasoning. Chi-Min Chan, Han Zhu, **Chunyang Jiang**, Jiaming Ji, Juntao Dai, Wei Xue, Sirui Han, Yike Guo. **ACL 2026**
 
 - Modeling the Brain’s Grammar: ROI-Guided fMRI Pretraining for Transferable and Interpretable Vision Decoding. Yulong Liu, Hua Xu, Yiyang Cai, **Chunyang Jiang**, Sirui Han, Yike Guo. **CVPR 2026**
+
+- HOMIE: Human-object Centric Video Personalization via Multimodal Intelligent Enhancement. Yiyang Cai, Nan Chen, Rongchang Xie, Junwen Pan, **Chunyang Jiang**, Cheng Chen, Wen Zhou, Zhenbang Sun, Wei Xue, Wenhan Luo, Yike Guo. **NeurIPS 2026**
+
+- Unified Context Evolution for LLM Agents. Zixuan Zhu, Yitong Hu, Yong Dai, Junfeng Fang, Chunyang Jiang, Senkang Hu, Yuzhi Zhao. **EMNLP 2026**
 
 - Foundation Cures Personalization: Improving Personalized Models' Prompt Consistency via Hidden Foundation Knowledge. Yiyang Cai, Zhengkai Jiang, Yulong Liu, **Chunyang Jiang**, Wei Xue, Wenhan Luo, Yike Guo. **NeurIPS 2025**
 
